@@ -314,6 +314,11 @@
     "review": "Revisa los campos resaltados."
   },
   "video": {
+    "aboutProduct": {
+      "eyebrow": "DESCUBRE SAFELAB",
+      "title": "Sobre el producto",
+      "description": "Conoce SafeLab y sus funcionalidades para el monitoreo de la cadena de frio clinica."
+    },
     "watchYoutube": "Ver en YouTube ↗",
     "product": {
       "eyebrow": "SAFELAB EN ACCIÓN",
