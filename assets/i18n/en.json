@@ -314,6 +314,11 @@
     "review": "Please review the highlighted fields."
   },
   "video": {
+    "aboutProduct": {
+      "eyebrow": "DISCOVER SAFELAB",
+      "title": "About the Product",
+      "description": "Discover SafeLab and its features for clinical cold chain monitoring."
+    },
     "watchYoutube": "Watch on YouTube ↗",
     "product": {
       "eyebrow": "SAFELAB IN PRACTICE",

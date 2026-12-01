@@ -30,6 +30,7 @@
   const isProductVideo = youtubeIdPattern.test(config.productVideoId || '');
   const videoIds = {
     product: isProductVideo ? config.productVideoId : config.validationVideoId,
+    'about-product': config.aboutProductVideoId,
     team: config.teamVideoId,
   };
   const videoFrames = document.querySelectorAll('[data-youtube-player]');
@@ -48,7 +49,7 @@
       iframe.className = 'cinema-iframe';
       iframe.title = kind === 'team'
         ? i18n('video.team.play', 'SafeLab About the Team')
-        : (isProductVideo
+        : (kind === 'about-product' || isProductVideo
           ? i18n('video.product.play', 'SafeLab About the Product')
           : i18n('video.product.playValidation', 'SafeLab validation interviews'));
       iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0`;
